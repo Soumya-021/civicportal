@@ -1,0 +1,11 @@
+{% extends 'complaints/base.html' %}
+{% block content %}
+<h2>My Complaints</h2>
+<ul>
+    {% for c in complaints %}
+        <li>{{ c.title }} - {{ c.status }}</li>
+    {% empty %}
+        <li>No complaints yet</li>
+    {% endfor %}
+</ul>
+{% endblock %}
